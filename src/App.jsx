@@ -296,7 +296,7 @@ function App() {
                 <div className="id-card-info">
                 <h3>Adeyemi E. Oluwatobi</h3>
                 <p>Full Stack Developer</p>
-                <span className="id-number">ID: AE-2026</span>
+                <span className="id-number">ID: AE-2025</span>
               </div>
             </div>
           </div>
@@ -574,7 +574,7 @@ function App() {
       <footer>
         <div className="container">
           <p>
-            © {new Date().getFullYear()} Adeyemi Emmanuel Oluwatobi · {' '}
+            © {new Date().getFullYear()} Adeyemi Emmanuel Oluwatobi · Built with React ·{' '}
             <a href="https://github.com/adeyemiemmanueltobi-blip" target="_blank" rel="noopener noreferrer">
               GitHub
             </a>
