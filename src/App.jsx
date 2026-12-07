@@ -574,7 +574,7 @@ function App() {
       <footer>
         <div className="container">
           <p>
-            © {new Date().getFullYear()} Adeyemi Emmanuel Oluwatobi · Built with React ·{' '}
+            © {new Date().getFullYear()} Adeyemi Emmanuel Oluwatobi ·{' '}
             <a href="https://github.com/adeyemiemmanueltobi-blip" target="_blank" rel="noopener noreferrer">
               GitHub
             </a>
